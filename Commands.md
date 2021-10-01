@@ -23,7 +23,7 @@
 | Name        | Description                                                       | Usage                           |
 |-------------|-------------------------------------------------------------------|---------------------------------|
 | lookup      | Look up an anime or manga on Anilist                              | `/lookup <manga/anime> <name>`  |
-| youtube     | Look up a YouTube video based on the name submitted               | `/youtube <video to look up>    | 
+| youtube     | Look up a YouTube video based on the name submitted               | `/youtube <video to look up>`   | 
 
 ## Stream
 | Name        | Description                                                        | Usage                           |
