@@ -1,3 +1,19 @@
+## Index
+
+- [/addstream \<streamer\>](#addstream-streamer)
+
+***
+
+#### `/addstream <streamer>`
+**User permissions:** Send messages, manage webhooks  
+**Bot permissions:** Send messages, view channel  
+**Arguments:**
+- `<streamer>` - the Twitch streamer to search for and notify of status changes
+
+Subscribe to notifications for the Twitch streamer in this channel.
+
+***
+
 ## Fun
 
 | Name        | Description                                                       | Usage                          |
