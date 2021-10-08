@@ -1,25 +1,44 @@
 ## Index
 
 - [/addstream \<streamer\>](#addstream-streamer)
+- [/activity \<activity\>](#activity-activity)
+- [/kanye](#kanye)
 
 ***
 
 #### `/addstream <streamer>`
-**User permissions:** Send messages, manage webhooks  
 **Bot permissions:** Send messages, view channel  
+**User permissions:** Send messages, manage webhooks  
 **Arguments:**
-- `<streamer>` - the Twitch streamer to search for and notify of status changes
+- `<streamer>` - Twitch streamer username
 
 Subscribe to notifications for the Twitch streamer in this channel.
 
 ***
 
-## Fun
+#### `/activity <activity>`
+**Bot permissions:** Create instant invite, send messages, view channel  
+**User permissions:** Send messages  
+**Arguments:**
+- `<activity>` - YouTube, Poker, Chess, Betrayal, Fishing, Letter Tile, Words Snack, Doodle Crew
 
-| Name        | Description                                                       | Usage                          |
-|-------------|-------------------------------------------------------------------|--------------------------------|
-| activity    | Creates an activity in the voice channel that you're currently in | `/activity <activity>`         |
-| kanye       | Gets a random Kanye quote from [kanye.rest](https://kanye.rest/)  | `/kanye`                       |
+Start an activity of your choosing in the event channel.
+
+***
+
+#### `/kanye`
+**Bot permissions:**  
+**User permissions:**
+
+Gets a random Kanye quote from [kanye.rest](https://kanye.rest/).
+
+***
+
+#### `/command <arg>`
+**Bot permissions:**  
+**User permissions:**  
+**Arguments:**
+- `<arg>` stuff goes here
 
 ## Music
 
